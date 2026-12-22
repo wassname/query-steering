@@ -6,6 +6,8 @@ authors:
   - family-names: Clark
     given-names: Michael J.
     alias: wassname
+    affiliation: "AI Safety ANZ"
+    orcid: "https://orcid.org/0009-0008-9023-8720"
     website: "https://github.com/wassname"
 version: 0.2.0
 date-released: 2026-09-26
